@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 概要
 
-吉里吉里（krkrZ）用の RichText プラグイン。`../richtext` のコアライブラリ（richtext_lib）を使用して TJS2 バインディングを提供する。
+吉里吉里（krkrZ）用の RichText プラグイン。`richtext` のコアライブラリ（richtext_lib）を使用して TJS2 バインディングを提供する。
 
 ## ビルド
 
@@ -26,7 +26,7 @@ Windows向け吉里吉里プラグイン開発では通常 `x64-windows` また�
 
 ## 依存関係
 
-- `../richtext` — コアライブラリ（richtext_lib 静的ライブラリ）。CMake の `add_subdirectory` で参照。
+- `richtext` — コアライブラリ（richtext_lib 静的ライブラリ）。CMake の `add_subdirectory` で参照。
 - `../tp_stub` — 吉里吉里プラグインSDK
 - `../ncbind` — 吉里吉里用 C++ バインダー
 
@@ -44,10 +44,10 @@ TJS2 の文字列は UTF-16 (`tjs_char*`) なので `tjsToU16()` / `u16ToTjs()` 
 
 ## ビルド成果物
 
-- `richtext.dll` — 吉里吉里プラグイン（`src/main.cpp` + `richtext_lib`）
+- `krkr_richtext.dll` — 吉里吉里プラグイン（`src/main.cpp` + `richtext_lib`）
 
 ## 参考ドキュメント
 
 - `manual.tjs` — TJS2 向け API リファレンス（擬似コード形式）
 - `実装.md` — 実装進捗
-- `../richtext/設計.md` — コアライブラリ設計資料
+- `richtext/設計.md` — コアライブラリ設計資料
